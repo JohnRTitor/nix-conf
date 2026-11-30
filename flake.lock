@@ -11,11 +11,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795346196,
-        "narHash": "sha256-muLltbR3u5UnaWulrS2GI/T8hvmiwBUOuxWLPwRx+kk=",
+        "lastModified": 1795803214,
+        "narHash": "sha256-Brhfrc+5GRemLF0XFYlRNGCgbVdfNm9oxioyg8MDlA0=",
         "owner": "johnrtitor",
         "repo": "ananicy-rs",
-        "rev": "5e30ba7d6a82a255b2676a4c4ee0a09d696f3cc3",
+        "rev": "a05124c50a7abed338d97b7f014bd3cff8d36c0c",
         "type": "github"
       },
       "original": {
@@ -846,11 +846,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795535432,
-        "narHash": "sha256-1HWvMTI5fenDn0tbwCX/teDbvuTeg7DRB+5Wqf915UQ=",
+        "lastModified": 1795701500,
+        "narHash": "sha256-7E4IZKhMYue2VUGyHCjoCM7vD8UfeWyxZTJS0wlyeTI=",
         "owner": "m-uvex",
         "repo": "loaf-fm",
-        "rev": "47d9546fa8cb7bcf9630e65dea3dc40268db3f11",
+        "rev": "be8afb85969e6dd6d175b2651c875e37e99d44ee",
         "type": "github"
       },
       "original": {

@@ -1,7 +1,7 @@
 {
   config,
   lib,
-  servicesSettings,
+  pkgs,
   ...
 }:
 {
@@ -34,6 +34,19 @@
     ./power.nix
     ./virtualisation.nix
   ];
+
+  # Creates a second boot entry with stock kernel, busybox
+  # Purposefully disable mounting NTFS windows as they are
+  # commmon point of failure, ie during fsck run
+  specialisation.safe.configuration = {
+    system.nixos.tags = [ "recovery" ];
+    environment.systemPackages = [ pkgs.busybox ];
+
+    boot.kernelPackages = lib.mkOverride 98 pkgs.linuxPackages_latest;
+
+    fileSystems."/mnt/WD-Shared".enable = false;
+    fileSystems."/mnt/Crucial-Shared".enable = false;
+  };
 
   # Dont change this without reading documentation
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).

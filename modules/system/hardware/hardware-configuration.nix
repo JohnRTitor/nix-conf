@@ -50,7 +50,7 @@
   };
 
   fileSystems."/mnt/Crucial-Shared" = {
-    device = "/dev/disk/by-uuid/541D44F565372C93";
+    device = "/dev/disk/by-uuid/AC92013992010A12";
     fsType = "ntfs";
     options = [
       "noatime"
