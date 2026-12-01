@@ -67,7 +67,7 @@ let
       # paths from the source it was built from.
       dontFixup = true;
 
-      outputHash = "sha256-WLF9m/8lYOfsD0GVN7WbWpAXoJ7xo4zz7DzePr87av4=";
+      outputHash = "sha256-cq8MqurZxb5daqkvN9JlO3gPnwnYeETPXtBKT80jRB8=";
       outputHashAlgo = "sha256";
       outputHashMode = "recursive";
     };
@@ -80,7 +80,7 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "freebuff";
-  version = "0.2.27";
+  version = "0.2.38";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -93,8 +93,8 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "CodebuffAI";
     repo = "freebuff";
-    rev = "620a606328b1a67a775a2fb0f0adf792a93ba3ae";
-    hash = "sha256-dO2GOaizStwbSfZ3qe2R12zCxW8aTRKx37tynbOJBLE=";
+    rev = "164ccbbca13043d4035eb3bb0251f762acca5d54";
+    hash = "sha256-umyhFbSCNv4yaEz3HuI3KS+tZ8ZCdiSV2jpo3SWjod0=";
   };
 
   node_modules = nodeModules finalAttrs;

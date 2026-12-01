@@ -13,6 +13,43 @@
   "websearch": {
     "provider": "tinyfish",
   },
+  "providers": {
+    "nvidia": {
+      "name": "NVIDIA NIM",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "env": ["NVIDIA_API_KEY"],
+      "settings": {
+        "baseURL": "https://integrate.api.nvidia.com/v1",
+        "apiKey": "{file:~/.secrets/nvidia-api-key}"
+      }
+    },
+    "selora": {
+      "name": "Selora Gateway",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "env": ["SELORA_API_KEY"],
+      "settings": {
+        "baseURL": "https://api.selora.lol/v1",
+        "apiKey": "{file:~/.secrets/selora-api-key}"
+      },
+      "models": {
+        "claude-fable-5-1": { "name": "Claude Fable 5.1" },
+        "claude-fable-5": { "name": "Claude Fable 5" },
+        "claude-opus-5": { "name": "Claude Opus 5" },
+        "claude-sonnet-5": { "name": "Claude Sonnet 5" },
+        "claude-opus-4-8": { "name": "Claude Opus 4.8" },
+        "claude-opus-4-7": { "name": "Claude Opus 4.7" },
+        "claude-opus-4-6": { "name": "Claude Opus 4.6" },
+        "claude-haiku-4-5": { "name": "Claude Haiku 4.5" },
+        "claude-opus-5-5": { "name": "Claude Opus 5.5" },
+        "gpt-5-6-sol": { "name": "GPT-5.6 Sol" },
+        "gpt-5-6-luna": { "name": "GPT-5.6 Luna" },
+        "gpt-6-astra": { "name": "GPT-6 Astra" },
+        "kimi-k3": { "name": "Kimi K3" },
+        "glm-5.3": { "name": "GLM 5.3" },
+        "glm-5.3-flash": { "name": "GLM 5.3 Flash" }
+      }
+    }
+  },
   "default_agent": "build",
   "experimental": {
     "todo": true,
