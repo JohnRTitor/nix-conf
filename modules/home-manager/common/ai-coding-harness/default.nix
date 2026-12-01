@@ -9,6 +9,6 @@
     # ./cline
   ];
   home.packages = [
-    # self.packages.${pkgs.stdenv.hostPlatform.system}.freebuff
+    self.packages.${pkgs.stdenv.hostPlatform.system}.freebuff
   ];
 }

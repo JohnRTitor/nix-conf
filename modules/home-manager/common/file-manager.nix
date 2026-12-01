@@ -10,9 +10,10 @@ lib.mkMerge [
   (lib.mkIf (config.myOptions.programsSettings.fileManager == "loaf") {
     home.packages = [
       inputs.loaf-fm.packages.${pkgs.hostPlatform.system}.default
+      pkgs._7zip-zstd-rar
     ];
   })
-  
+
   (lib.mkIf (config.myOptions.programsSettings.fileManager == "dolphin") {
     home.packages = with pkgs.kdePackages; [
       dolphin
