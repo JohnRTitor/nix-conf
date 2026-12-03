@@ -25,9 +25,9 @@
       url = "https://github.com/NixOS/nixpkgs/commit/4981f0e5d3e941f9c69b499da37f64e7b2a1fe55.patch?full_index=1";
       flake = false;
     };
-    # Local patch: update opencode to 2.3.0 (package.nix only)
+    # Local patch: update opencode to 2.4.4 (package.nix only)
     nixpkgs-patch-opencode = {
-      url = "path:./patches/opencode-2.3.0.patch";
+      url = "path:./patches/opencode-2.4.4.patch";
       flake = false;
     };
 

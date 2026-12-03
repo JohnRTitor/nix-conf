@@ -846,11 +846,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795701500,
-        "narHash": "sha256-7E4IZKhMYue2VUGyHCjoCM7vD8UfeWyxZTJS0wlyeTI=",
+        "lastModified": 1796242082,
+        "narHash": "sha256-ZdUTVrYnAtkiVZ+HSDfW/UYbNavV90AU/6LDvO/bSWM=",
         "owner": "m-uvex",
         "repo": "loaf-fm",
-        "rev": "be8afb85969e6dd6d175b2651c875e37e99d44ee",
+        "rev": "d8b5adaa3eebeedb4ff85f1b4e0f9538afe8e959",
         "type": "github"
       },
       "original": {
@@ -1020,11 +1020,11 @@
     "nixpkgs-patch-opencode": {
       "flake": false,
       "locked": {
-        "path": "./patches/opencode-2.3.0.patch",
+        "path": "./patches/opencode-2.4.4.patch",
         "type": "path"
       },
       "original": {
-        "path": "./patches/opencode-2.3.0.patch",
+        "path": "./patches/opencode-2.4.4.patch",
         "type": "path"
       },
       "parent": []
@@ -1464,11 +1464,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795611204,
-        "narHash": "sha256-Wl9ZHxN8QzYkmPjn99/A3dGTQWv8YtcF48Y9pamnKUI=",
+        "lastModified": 1796297339,
+        "narHash": "sha256-c0LT2vv9bgZORVvPlWiPFMuDVvdOYOOJs0n+ir5v+ko=",
         "owner": "johnrtitor",
         "repo": "xdg-desktop-portal-gtk4",
-        "rev": "c76b609caea8ef062188d217e1f9a123fb234453",
+        "rev": "0d7f1aa96e1554014fbf328096717af5849b8e70",
         "type": "github"
       },
       "original": {
