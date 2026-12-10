@@ -12,10 +12,15 @@
     recursive = true;
   };
 
-  # Prompts are referenced from opencode.json as {file:./prompts/<name>.txt},
-  # so they must land next to the config file as real files, not symlinks.
-  xdg.configFile."opencode/prompts" = {
-    source = ./prompts;
+  # Agent definitions in the v2 Markdown format
+  xdg.configFile."opencode/agents" = {
+    source = ./agents;
+    recursive = true;
+  };
+
+  # Markdown slash commands discovered by OpenCode
+  xdg.configFile."opencode/commands" = {
+    source = ./commands;
     recursive = true;
   };
 }
