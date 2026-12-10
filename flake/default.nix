@@ -68,7 +68,9 @@ in
           microcode-src = inputs.platomav-microcode;
         };
         xdg-desktop-portal-gtk4 = inputs.xdg-desktop-portal-gtk4.packages.${system}.xdg-desktop-portal-gtk4;
-        zsh-pulse = inputs.zsh-pulse.packages.${system}.default;
+        ananicy-rs = inputs.ananicy-rs.packages.${system}.ananicy-rs;
+        zsh-pulse = inputs.zsh-pulse.packages.${system}.zsh-pulse;
+        nmrs-gui = inputs.nmrs-gui.packages.${system}.default;
       };
     };
 }
