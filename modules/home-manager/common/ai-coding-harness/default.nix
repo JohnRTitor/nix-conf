@@ -1,5 +1,6 @@
 {
   self,
+  inputs,
   pkgs,
   ...
 }:
@@ -9,6 +10,7 @@
     # ./cline
   ];
   home.packages = [
-    self.packages.${pkgs.stdenv.hostPlatform.system}.freebuff
+    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.codebuddy-code
+    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.freebuff
   ];
 }

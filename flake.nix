@@ -133,6 +133,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    llm-agents = {
+      url = "github:numtide/llm-agents.nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     odysseus = {
       url = "github:JohnRTitor/odysseus/nix";
       inputs.nixpkgs.follows = "nixpkgs";
