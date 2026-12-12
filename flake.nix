@@ -89,11 +89,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nmrs-gui = {
-      url = "github:freedesktop-rs/nmrs-gui";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     xdg-desktop-portal-gtk4 = {
       url = "github:johnrtitor/xdg-desktop-portal-gtk4";
       inputs.nixpkgs.follows = "nixpkgs";

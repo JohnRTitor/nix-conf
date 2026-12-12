@@ -1,4 +1,4 @@
-_: {
+{
   wayland.windowManager.hyprland = {
     settings.workspace_rule = [
       {
@@ -311,7 +311,7 @@ _: {
       {
         name = "NetworkManger";
         match = {
-          class = "^(nm-applet|nm-connection-editor|blueman-manager)$";
+          class = "^(nm-applet|nm-connection-editor|nmrs|blueman-manager)$";
         };
         tag = "+settings";
       }
