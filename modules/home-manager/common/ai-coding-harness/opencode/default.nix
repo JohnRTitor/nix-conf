@@ -1,24 +1,18 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
-    opencode
+    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode2
   ];
 
   xdg.configFile."opencode/opencode.json".source = ./opencode.json;
   xdg.configFile."opencode/AGENTS.md".source = ./opencode-agents.md;
 
-  # The workflow skill bundled with rust-anything (v2.0.2), installed for OpenCode.
-  xdg.configFile."opencode/skills/rust-anything" = {
-    source = ./skills/rust-anything;
-    recursive = true;
-  };
-
-  # Agent definitions in the v2 Markdown format
+  # Agent definitions
   xdg.configFile."opencode/agents" = {
     source = ./agents;
     recursive = true;
   };
 
-  # Markdown slash commands discovered by OpenCode
+  # Slash commands
   xdg.configFile."opencode/commands" = {
     source = ./commands;
     recursive = true;

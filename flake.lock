@@ -898,11 +898,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796228076,
-        "narHash": "sha256-VmjLkxjpC5WDZUTiiKrlcMi6GQfKtS0uhcdm311QVrY=",
+        "lastModified": 1797151152,
+        "narHash": "sha256-UImoV5FV4aukterQMq4jKYE2kC90qw8UqGq39qScArc=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "d029fc76ac85d2ac50c66975edbc2bda5a76f36c",
+        "rev": "74eb504725e496cc94f6b8d9092ec09bda4a009e",
         "type": "github"
       },
       "original": {
@@ -1089,18 +1089,6 @@
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/commit/4981f0e5d3e941f9c69b499da37f64e7b2a1fe55.patch?full_index=1"
       }
-    },
-    "nixpkgs-patch-opencode": {
-      "flake": false,
-      "locked": {
-        "path": "./patches/opencode-2.4.4.patch",
-        "type": "path"
-      },
-      "original": {
-        "path": "./patches/opencode-2.4.4.patch",
-        "type": "path"
-      },
-      "parent": []
     },
     "nixpkgs-patcher": {
       "locked": {
@@ -1330,7 +1318,6 @@
         "nixpkgs-patch-bcachefs-module": "nixpkgs-patch-bcachefs-module",
         "nixpkgs-patch-hyprland-module": "nixpkgs-patch-hyprland-module",
         "nixpkgs-patch-limine-module": "nixpkgs-patch-limine-module",
-        "nixpkgs-patch-opencode": "nixpkgs-patch-opencode",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "noctalia": "noctalia",
         "nur": "nur",

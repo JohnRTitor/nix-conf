@@ -2,14 +2,6 @@
   "$schema": "https://opencode.ai/config.json",
   "lsp": true,
   "plugins": ["github:itsyasirkhandev/opencode-cline-free"],
-  "mcp": {
-    "servers": {
-      "rust-anything": {
-        "type": "local",
-        "command": ["rust-anything", "mcp"]
-      }
-    }
-  },
   "websearch": {
     "provider": "tinyfish",
   },
