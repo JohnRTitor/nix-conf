@@ -919,11 +919,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796242082,
-        "narHash": "sha256-ZdUTVrYnAtkiVZ+HSDfW/UYbNavV90AU/6LDvO/bSWM=",
+        "lastModified": 1797174656,
+        "narHash": "sha256-HVhSa2kbPOkf67NrvOpvqXUH3HWCPqi35U4jKT+LI/o=",
         "owner": "m-uvex",
         "repo": "loaf-fm",
-        "rev": "d8b5adaa3eebeedb4ff85f1b4e0f9538afe8e959",
+        "rev": "7b095748f49236e6f38f72f137475a2c931627e1",
         "type": "github"
       },
       "original": {
