@@ -64,6 +64,7 @@ in
         rust-anything = pkgs.callPackage ../packages/rust-anything { };
         hyperledger-fabric = pkgs.callPackage ../packages/hyperledger-fabric { };
         google-chrome_repackaged = pkgs-unfree.callPackage ../packages/google-chrome-repackaged.nix { };
+        opera = pkgs-unfree.callPackage ../packages/opera { };
         microcode-amd-platomav = pkgs-unfree.callPackage ../packages/microcode-amd-platomav {
           microcode-src = inputs.platomav-microcode;
         };

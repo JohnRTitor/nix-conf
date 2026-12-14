@@ -8,14 +8,14 @@
 }:
 {
   # Zen-browser
-  programs.firefox = {
-    enable = true;
-    package = inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default;
-    policies = {
-      DontCheckDefaultBrowser = true; # disable the annoying popup at startup
-      HardwareAcceleration = true;
-    };
-  };
+  # programs.firefox = {
+  #   enable = true;
+  #   package = inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  #   policies = {
+  #     DontCheckDefaultBrowser = true; # disable the annoying popup at startup
+  #     HardwareAcceleration = true;
+  #   };
+  # };
 
   environment.systemPackages =
     (with pkgs; [
@@ -23,5 +23,6 @@
     ])
     ++ [
       self.packages.${pkgs.stdenv.hostPlatform.system}.google-chrome_repackaged
+      self.packages.${pkgs.stdenv.hostPlatform.system}.opera
     ];
 }
