@@ -30,5 +30,7 @@
     ++ [
       # Add Hyperledger Fabric peer/tools
       self.packages.${pkgs.hostPlatform.system}.hyperledger-fabric
+
+      self.packages.${pkgs.hostPlatform.system}.renode
     ];
 }
