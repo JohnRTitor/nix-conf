@@ -18,6 +18,9 @@ rustPlatform.buildRustPackage (finalAttrs: {
   pname = "nmrs-gui";
   version = "2.3.0";
 
+  __structuredAttrs = true;
+  strictDeps = true;
+
   src = fetchFromGitHub {
     owner = "freedesktop-rs";
     repo = "nmrs-gui";
@@ -26,10 +29,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
   };
 
   cargoHash = "sha256-8YdnwWUWxKY8rT3Pje12AsXjDGKSPNTYTKbZPjMugLw=";
-
-  postPatch = ''
-    rm rust-toolchain.toml
-  '';
 
   nativeBuildInputs = [ pkg-config ];
 
@@ -62,7 +61,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   doInstallCheck = true;
   nativeInstallCheckInputs = [ versionCheckHook ];
-  versionCheckProgramArg = "--version";
 
   passthru.updateScript = nix-update-script { };
 

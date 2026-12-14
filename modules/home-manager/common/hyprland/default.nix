@@ -39,5 +39,4 @@
     ];
 
   systemd.user.packages = [ self.packages.${pkgs.stdenv.hostPlatform.system}.nmrs-gui ];
-  systemd.user.services.nmrs-tray.Install.WantedBy = [ "hyprland-session.target" ];
 }
