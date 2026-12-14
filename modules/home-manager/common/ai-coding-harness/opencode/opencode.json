@@ -2,6 +2,14 @@
   "$schema": "https://opencode.ai/config.json",
   "lsp": true,
   "plugins": ["github:itsyasirkhandev/opencode-cline-free"],
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": ["browse", "mcp"]
+      }
+    }
+  },
   "websearch": {
     "provider": "tinyfish",
   },

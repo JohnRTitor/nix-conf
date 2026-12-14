@@ -28,8 +28,6 @@
       # jetbrains.idea
     ])
     ++ [
-      self.packages.${pkgs.hostPlatform.system}.rust-anything
-
       # Add Hyperledger Fabric peer/tools
       self.packages.${pkgs.hostPlatform.system}.hyperledger-fabric
     ];

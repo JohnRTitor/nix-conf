@@ -128,9 +128,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Do NOT follow consumer nixpkgs: cache.numtide.com substituters
+    # only hit against their nixpkgs revision.
     llm-agents = {
       url = "github:numtide/llm-agents.nix";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     odysseus = {
