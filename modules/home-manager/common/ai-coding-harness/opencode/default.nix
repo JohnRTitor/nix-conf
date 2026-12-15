@@ -6,7 +6,7 @@
 }:
 {
   home.packages = with pkgs; [
-    inputs.llm-agents.packages.${system}.opencode2
+    inputs.llm-agents.packages.${system}.opencode
   ];
 
   xdg.configFile."opencode/opencode.json".source = ./opencode.json;
