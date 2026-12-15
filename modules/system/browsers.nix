@@ -1,6 +1,7 @@
 # This config file is used to configure browsers
 {
-  self,
+  selfPkgs,
+  system,
   pkgs,
   pkgs-master,
   inputs,
@@ -10,7 +11,7 @@
   # Zen-browser
   # programs.firefox = {
   #   enable = true;
-  #   package = inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  #   package = inputs.zen-browser.packages.${system}.default;
   #   policies = {
   #     DontCheckDefaultBrowser = true; # disable the annoying popup at startup
   #     HardwareAcceleration = true;
@@ -22,7 +23,7 @@
       # tor-browser
     ])
     ++ [
-      self.packages.${pkgs.stdenv.hostPlatform.system}.google-chrome_repackaged
-      self.packages.${pkgs.stdenv.hostPlatform.system}.opera
+      selfPkgs.google-chrome_repackaged
+      selfPkgs.opera
     ];
 }

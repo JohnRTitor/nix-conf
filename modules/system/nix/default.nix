@@ -1,6 +1,6 @@
 {
   config,
-  pkgs,
+  system,
   inputs,
   userSettings,
   ...
@@ -28,18 +28,16 @@
   # ExecStart references `${nixPackage}/libexec/nix-nswrapper`, which only the
   # `nix-everything` output provides. Dropping the build gate is enough, because
   # nixpkgs only adds `checkInputs` to `nativeBuildInputs` when `doCheck` is set.
-  nix.package = inputs.determinate-nix.packages.${pkgs.stdenv.hostPlatform.system}.nix.overrideAttrs (
-    old: {
-      doCheck = false;
-      meta = (old.meta or { }) // {
-        outputsToInstall = [
-          "out"
-          "man"
-          "doc"
-        ];
-      };
-    }
-  );
+  nix.package = inputs.determinate-nix.packages.${system}.nix.overrideAttrs (old: {
+    doCheck = false;
+    meta = (old.meta or { }) // {
+      outputsToInstall = [
+        "out"
+        "man"
+        "doc"
+      ];
+    };
+  });
 
   # THIS IS REQUIRED BUT ALSO DANGEROUS
   # main user has access to nix store

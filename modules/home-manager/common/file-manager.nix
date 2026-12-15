@@ -1,5 +1,6 @@
 {
-  self,
+  selfPkgs,
+  system,
   inputs,
   config,
   lib,
@@ -9,7 +10,7 @@
 lib.mkMerge [
   (lib.mkIf (config.myOptions.programsSettings.fileManager == "loaf") {
     home.packages = [
-      inputs.loaf-fm.packages.${pkgs.hostPlatform.system}.default
+      inputs.loaf-fm.packages.${system}.default
       pkgs._7zip-zstd-rar
     ];
   })
@@ -44,9 +45,8 @@ lib.mkMerge [
     };
 
     # Needed by kbuildsycoca6
-    xdg.configFile."menus/applications.menu".source = "${
-      self.packages.${pkgs.stdenv.hostPlatform.system}.plasma-xdg-menu
-    }/etc/xdg/menus/plasma-applications.menu";
+    xdg.configFile."menus/applications.menu".source =
+      "${selfPkgs.plasma-xdg-menu}/etc/xdg/menus/plasma-applications.menu";
 
     systemd.user.services.kbuildsycoca6 = {
       Unit = {

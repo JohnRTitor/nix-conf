@@ -1,5 +1,5 @@
 {
-  self,
+  selfPkgs,
   lib,
   pkgs,
   config,
@@ -25,7 +25,7 @@ lib.mkMerge [
 
       extraPortals = lib.mkForce [
         config.programs.hyprland.portalPackage
-        self.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-gtk4
+        selfPkgs.xdg-desktop-portal-gtk4
 
       ];
 

@@ -1,7 +1,7 @@
 {
-  self,
+  selfPkgs,
+  system,
   inputs,
-  pkgs,
   ...
 }:
 {
@@ -10,14 +10,14 @@
     # ./cline
   ];
   home.packages = [
-    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.codebuddy-code
-    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.freebuff
+    inputs.llm-agents.packages.${system}.codebuddy-code
+    inputs.llm-agents.packages.${system}.freebuff
 
     ## MCP Servers ##
     # MCP server that lets agents use a real Chromium browser
-    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode-browse
+    inputs.llm-agents.packages.${system}.opencode-browse
 
     # MCP server for Rust rewrites
-    self.packages.${pkgs.hostPlatform.system}.rust-anything
+    selfPkgs.rust-anything
   ];
 }

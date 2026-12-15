@@ -1,8 +1,7 @@
 {
   config,
   lib,
-  pkgs,
-  self,
+  selfPkgs,
   ...
 }:
 let
@@ -44,7 +43,7 @@ in
       #
       # Replaces fast-syntax-highlighting and marlonrichert/zsh-autocomplete
       # with sub-microsecond latency and zero subshells.
-      source ${self.packages.${pkgs.stdenv.hostPlatform.system}.zsh-pulse}/share/zsh-pulse/init.zsh
+      source ${selfPkgs.zsh-pulse}/share/zsh-pulse/init.zsh
     '';
 
     dotDir = "${config.xdg.configHome}/zsh";

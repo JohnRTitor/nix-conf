@@ -1,5 +1,5 @@
 {
-  self,
+  selfPkgs,
   inputs,
   pkgs,
   ...
@@ -29,8 +29,8 @@
     ])
     ++ [
       # Add Hyperledger Fabric peer/tools
-      self.packages.${pkgs.hostPlatform.system}.hyperledger-fabric
+      selfPkgs.hyperledger-fabric
 
-      self.packages.${pkgs.hostPlatform.system}.renode
+      selfPkgs.renode
     ];
 }

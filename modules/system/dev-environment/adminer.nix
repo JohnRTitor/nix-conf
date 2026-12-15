@@ -2,7 +2,7 @@
 # This is a configuration file for the adminer.local virtual host
 # It is a database management tool that is a single PHP file
 {
-  self,
+  selfPkgs,
   config,
   lib,
   pkgs,
@@ -38,7 +38,7 @@ lib.mkIf config.myOptions.devSettings.nginx {
         include ${config.services.nginx.package}/conf/fastcgi.conf;
       '';
     };
-    root = "${self.packages.${pkgs.stdenv.hostPlatform.system}.adminneo-with-theme}";
+    root = "${selfPkgs.adminneo-with-theme}";
   };
 
   # PHP-FPM pool configuration

@@ -1,8 +1,7 @@
 {
   config,
-  pkgs,
   pkgs-master,
-  self,
+  selfPkgs,
   ...
 }:
 {
@@ -14,6 +13,5 @@
   # And do NOT use Zenpower because it lacks support for 7000 series
 
   # load the latest microcode from platomav's repository
-  hardware.cpu.amd.microcodePackage =
-    self.packages.${pkgs.stdenv.hostPlatform.system}.microcode-amd-platomav;
+  hardware.cpu.amd.microcodePackage = selfPkgs.microcode-amd-platomav;
 }

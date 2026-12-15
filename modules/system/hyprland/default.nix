@@ -2,12 +2,12 @@
 # this config file contains package, portal and services declaration
 # made specifically for hyprland
 {
-  self,
   config,
   lib,
   pkgs,
   pkgs-master,
   inputs,
+  system,
   ...
 }:
 let
@@ -49,9 +49,8 @@ in
   programs.hyprland = {
     enable = true;
 
-    package = inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland;
-    portalPackage =
-      inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland;
+    package = inputs.hyprland.packages.${system}.hyprland;
+    portalPackage = inputs.hyprland.packages.${system}.xdg-desktop-portal-hyprland;
   };
 
   services.displayManager.sessionPackages = lib.mapAttrsToList (

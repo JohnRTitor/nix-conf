@@ -1,6 +1,12 @@
-{ inputs, pkgs, ... }: {
+{
+  inputs,
+  pkgs,
+  system,
+  ...
+}:
+{
   home.packages = with pkgs; [
-    inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode2
+    inputs.llm-agents.packages.${system}.opencode2
   ];
 
   xdg.configFile."opencode/opencode.json".source = ./opencode.json;

@@ -1,4 +1,4 @@
-{ self, pkgs, ... }:
+{ selfPkgs, pkgs, ... }:
 {
   imports = [
     ./core
@@ -35,8 +35,8 @@
       glib
     ]
     ++ [
-      self.packages.${pkgs.stdenv.hostPlatform.system}.nmrs-gui
+      selfPkgs.nmrs-gui
     ];
 
-  systemd.user.packages = [ self.packages.${pkgs.stdenv.hostPlatform.system}.nmrs-gui ];
+  systemd.user.packages = [ selfPkgs.nmrs-gui ];
 }

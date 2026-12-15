@@ -23,6 +23,7 @@ in
       {
         networking.hostName = "Ainz-NIX";
       }
+      ../modules/lib/system-arg.nix
       ../modules/system
 
       ### OPTIONS & PREFERENCES ###
@@ -74,6 +75,7 @@ in
               ../modules/lib/options-definitions.nix
 
               ### LOCAL USER MODULES ###
+              ../modules/lib/system-arg.nix
               ../modules/pkgs-configuration/user-packages/common.nix
             ];
           in

@@ -1,6 +1,5 @@
 {
-  self,
-  pkgs,
+  selfPkgs,
   config,
   ...
 }:
@@ -11,7 +10,7 @@
   qt.kvantum.enable = true;
   qt.kvantum.settings.General.theme = "BonaFides-Rounded-Kvantum";
   qt.kvantum.themes = [
-    (self.packages.${pkgs.stdenv.hostPlatform.system}.bonafides-rounded-kvantum-customised.override {
+    (selfPkgs.bonafides-rounded-kvantum-customised.override {
       colors = config.stylix.base16Scheme;
     })
   ];

@@ -4,7 +4,7 @@
 # Some packages/apps maybe handled by config options
 # They are scattered in ../system/ ../home-manager/ and ../programs/ directories
 {
-  self,
+  selfPkgs,
   pkgs,
   pkgs-master,
   inputs,
@@ -30,7 +30,7 @@
       # Can be used to install latest version of some packages
     ])
     ++ [
-      # self.packages.${pkgs.stdenv.hostPlatform.system}.fhs-shell
+      # selfPkgs.fhs-shell
     ];
   services.flatpak.packages = (import ./flatpak-packages.nix).systemPackages;
 }
