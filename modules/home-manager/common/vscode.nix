@@ -32,7 +32,14 @@ in
       (with (pkgs.forVSCodeVersion config.programs.vscode.package.version).vscode-marketplace; [
         ## Language support ##
         jnoortheen.nix-ide # Nix language support
-        # ms-python.python # Python language support
+        # Python: Ruff (lint/format) + ty (types/LSP) replace Pylance.
+        # ms-python.python is kept only for interpreter selection, debugging
+        # and Jupyter; its pack-mate Pylance is intentionally not listed and
+        # "python.languageServer" below keeps it inert if it ever returns.
+        ms-python.python # Python interpreter/debug/Jupyter (no Pylance)
+        astral-sh.ty # ty type checker + language server
+        charliermarsh.ruff # Ruff linter + formatter
+
         # ms-vscode.cpptools-extension-pack # C/C++ extension pack
         tamasfe.even-better-toml # TOML language support
         # bmewburn.vscode-intelephense-client # PHP language support
@@ -110,6 +117,24 @@ in
           null;
 
       "dev.containers.dockerPath" = "docker"; # Rootless Docker is the running engine
+
+      ## Python: Ruff + ty (Pylance deliberately absent) ##
+      # ty normally defaults "python.languageServer" to "None"; set it
+      # explicitly so Pylance stays inert even as an ms-python.python
+      # pack dependency.
+      "python.languageServer" = "None";
+      # Resolve ruff/ty from the selected interpreter / VIRTUAL_ENV / .venv.
+      # For devenv projects: launch VS Code from the devenv shell (or let
+      # direnv reload it), select .devenv/state/venv/bin/python as the
+      # interpreter, or pin [tool.ty.environment] python in pyproject.toml.
+      "ruff.importStrategy" = "fromEnvironment";
+      "ty.importStrategy" = "fromEnvironment";
+      "ty.experimental.useUv" = "on";
+      "[python]"."editor.defaultFormatter" = "charliermarsh.ruff";
+      "[python]"."editor.codeActionsOnSave" = {
+        "source.fixAll.ruff" = "explicit";
+        "source.organizeImports.ruff" = "explicit";
+      };
 
       ## Formatter Config ##
       "editor.defaultFormatter" = "esbenp.prettier-vscode";
