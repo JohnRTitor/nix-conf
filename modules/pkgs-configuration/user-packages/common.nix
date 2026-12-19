@@ -16,10 +16,10 @@
       # feel free to add your own or remove some of them
 
       ## ARCHIVING TOOLS ##
-      # zip
-      # unzip
-      # p7zip
-      # gnutar
+      zip
+      unzip
+      _7zip-zstd-rar
+      gnutar
       # gzip
       # xz
       # bzip2
@@ -28,11 +28,11 @@
       # zlib
       # zstd
 
-      # utils
+      ## Utils ###
       # ripgrep # recursively searches directories for a regex pattern
-      # jq # A lightweight and flexible command-line JSON processor
+      jq # A lightweight and flexible command-line JSON processor
       # yq-go # yaml processer https://github.com/mikefarah/yq
-      # fzf # A command-line fuzzy finder
+      file # view file details
 
       ## NETWORKING TOOLS ##
       # mtr # A network diagnostic tool
@@ -44,18 +44,10 @@
       # nmap # A utility for network discovery and security auditing
       # ipcalc  # it is a calculator for the IPv4/v6 addresses
 
-      ## MISCELLANEOUS ##
-      # cowsay
-      # file
-
-      ## Productivity ##
-      # hugo # static site generator
-      # glow # markdown previewer in terminal
-
       # system call monitoring
       # strace # system call monitoring
       # ltrace # library call monitoring
-      # lsof # list open files
+      lsof # list open files
 
       ## SYSTEM TOOLS ##
       # sysstat
