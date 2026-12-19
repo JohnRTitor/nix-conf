@@ -41,6 +41,8 @@
     ./file-manager.nix
     ./gui-suite.nix
 
+    ./vscode.nix
+
     ./kvantum.nix
 
     ./images-wallpapers.nix

@@ -102,6 +102,20 @@
                 default = "google-chrome";
                 description = "Default browser (e.g., google-chrome)";
               };
+              vscode = lib.mkOption {
+                type = lib.types.enum [
+                  "managed"
+                  "unmanaged"
+                  "disabled"
+                ];
+                default = "unmanaged";
+                description = ''
+                  VS Code mode:
+                  - "managed": settings and extensions are managed by Nix (read-only)
+                  - "unmanaged": VS Code is installed, settings are edited in the app
+                  - "disabled": VS Code is not installed
+                '';
+              };
             };
           }
         )
