@@ -896,11 +896,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797358433,
-        "narHash": "sha256-3wwXY6juEKjE67irtverq6OfiFhC6UA1EDNCrvus2hw=",
+        "lastModified": 1797673239,
+        "narHash": "sha256-NWKFV0ZldL28sVD3VtExf3woUAgvxLBnt3+BWFI80ZQ=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "ad5012f7057cf61e99630da2f0b1a069e461d8bb",
+        "rev": "2e706c66d91674e7c2fb5de9dcfa934e5549c054",
         "type": "github"
       },
       "original": {
@@ -917,11 +917,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797174656,
-        "narHash": "sha256-HVhSa2kbPOkf67NrvOpvqXUH3HWCPqi35U4jKT+LI/o=",
+        "lastModified": 1797602551,
+        "narHash": "sha256-1J22QobQ6PjxZ2U1BEaHTK7MoD66sPj/cECFjPE8ahE=",
         "owner": "m-uvex",
         "repo": "loaf-fm",
-        "rev": "7b095748f49236e6f38f72f137475a2c931627e1",
+        "rev": "56adecadf773f514dc6c7b763669af44938c1ccd",
         "type": "github"
       },
       "original": {
