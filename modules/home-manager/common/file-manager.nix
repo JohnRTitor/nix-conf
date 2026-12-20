@@ -1,5 +1,4 @@
 {
-  selfPkgs,
   system,
   inputs,
   config,
@@ -46,7 +45,7 @@ lib.mkMerge [
 
     # Needed by kbuildsycoca6
     xdg.configFile."menus/applications.menu".source =
-      "${selfPkgs.plasma-xdg-menu}/etc/xdg/menus/plasma-applications.menu";
+      "${inputs.nur-packages.packages.${system}.plasma-xdg-menu-schemas}/etc/xdg/menus/plasma-applications.menu";
 
     systemd.user.services.kbuildsycoca6 = {
       Unit = {

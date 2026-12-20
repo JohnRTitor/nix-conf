@@ -36,6 +36,6 @@
     ])
     ++ [
       selfPkgs.google-chrome_repackaged
-      selfPkgs.opera
+      inputs.nur-packages.packages.${system}.opera
     ];
 }

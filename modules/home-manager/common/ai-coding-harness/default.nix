@@ -1,5 +1,4 @@
 {
-  selfPkgs,
   system,
   inputs,
   ...
@@ -18,6 +17,6 @@
     inputs.llm-agents.packages.${system}.opencode-browse
 
     # MCP server for Rust rewrites
-    selfPkgs.rust-anything
+    inputs.nur-packages.packages.${system}.rust-anything
   ];
 }

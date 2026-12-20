@@ -1221,6 +1221,26 @@
         "type": "github"
       }
     },
+    "nur-packages": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797770190,
+        "narHash": "sha256-TY9FfDCgLHpA7ORDnXcQ80WYvugnlIxZSHZ4hvA972I=",
+        "owner": "JohnRTitor",
+        "repo": "nur-packages",
+        "rev": "a5550745ef89ff3c16193de63fc71df441bb3957",
+        "type": "github"
+      },
+      "original": {
+        "owner": "JohnRTitor",
+        "repo": "nur-packages",
+        "type": "github"
+      }
+    },
     "odysseus": {
       "inputs": {
         "flake-compat": [
@@ -1244,22 +1264,6 @@
         "owner": "JohnRTitor",
         "ref": "nix",
         "repo": "odysseus",
-        "type": "github"
-      }
-    },
-    "platomav-microcode": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1788475946,
-        "narHash": "sha256-J1Pizu2O+ElNvYbFERZd3sKwAR3yqXwz828EDrNrFoM=",
-        "owner": "platomav",
-        "repo": "CPUMicrocodes",
-        "rev": "53e47114a0612cba145f9f4bbe882d1a74ab95b1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "platomav",
-        "repo": "CPUMicrocodes",
         "type": "github"
       }
     },
@@ -1335,8 +1339,8 @@
         "nixpkgs-patcher": "nixpkgs-patcher",
         "noctalia": "noctalia",
         "nur": "nur",
+        "nur-packages": "nur-packages",
         "odysseus": "odysseus",
-        "platomav-microcode": "platomav-microcode",
         "stylix": "stylix",
         "xdg-desktop-portal-gtk4": "xdg-desktop-portal-gtk4",
         "zen-browser": "zen-browser",

@@ -105,6 +105,12 @@
     };
 
     ### USER PACKAGES & APPS ###
+    # Personal package repository (also published to NUR).
+    nur-packages = {
+      url = "github:JohnRTitor/nur-packages";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # zsh-pulse: incremental syntax highlighting for zsh, in Rust.
     # A local checkout, so the plugin can be rebuilt while it is being worked
     # on.
@@ -140,11 +146,6 @@
       inputs.flake-compat.follows = "flake-compat";
     };
 
-    ### NON-FLAKE REPOSITORIES ###
-    platomav-microcode = {
-      url = "github:platomav/CPUMicrocodes"; # For getting latest AMD microcode updates
-      flake = false;
-    };
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } { imports = [ ./flake ]; };
