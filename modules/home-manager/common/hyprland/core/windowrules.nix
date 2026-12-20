@@ -29,6 +29,7 @@
         match = {
           title = "^(Picture-in-Picture|Picture in picture)$";
         };
+        opacity = "1.0 1.0";
         # keep_aspect_ratio = true;
         tag = "+pip";
       }
@@ -471,7 +472,7 @@
       }
 
       {
-        name = "Picture in Picture";
+        name = "Picture in Picture general";
         match = {
           tag = "pip*";
         };
