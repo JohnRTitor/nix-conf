@@ -478,7 +478,9 @@
         float = true;
         move = "72% = 7%";
         opacity = "0.95 0.75";
-        pin = "0";
+        # Pinning keeps the PIP window visible on every workspace, like a bar.
+        # Note that Hyprland ignores pinning on non-floating windows
+        pin = true;
       }
 
       {
