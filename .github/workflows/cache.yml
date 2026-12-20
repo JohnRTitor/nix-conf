@@ -76,6 +76,9 @@ jobs:
         if: matrix.target.large_build != true
         uses: DeterminateSystems/determinate-nix-action@main
 
+      - name: setup magic nix cache
+        uses: DeterminateSystems/magic-nix-cache-action@v15
+
       - uses: actions/checkout@v7
 
       - name: Setup Nushell
