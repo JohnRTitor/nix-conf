@@ -59,7 +59,6 @@ in
             { };
         utterly-sweet-kvantum = pkgs.callPackage ../packages/utterly-sweet-kvantum { };
         weather-python-script = pkgs.callPackage ../packages/weather-python-script.nix { };
-        firefly-cli = pkgs.callPackage ../packages/firefly-cli { };
         hyperledger-fabric = pkgs.callPackage ../packages/hyperledger-fabric { };
         google-chrome_repackaged = pkgs-unfree.callPackage ../packages/google-chrome-repackaged.nix { };
         xdg-desktop-portal-gtk4 = inputs.xdg-desktop-portal-gtk4.packages.${system}.xdg-desktop-portal-gtk4;
