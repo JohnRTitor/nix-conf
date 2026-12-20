@@ -3,10 +3,6 @@
 pkgs.writeShellApplication {
   name = "random-border-colors";
 
-  runtimeInputs = with pkgs; [
-    openssl
-  ];
-
   text = ''
     set -euo pipefail
 
@@ -42,15 +38,27 @@ pkgs.writeShellApplication {
         esac
     done
 
+    # Hue-ordered rainbow; each gradient is a random 10-color slice of this wheel.
+    RAINBOW=(
+        "ff0000" "ff7f00" "ffff00" "7fff00"
+        "00ff00" "00ff7f" "00ffff" "007fff"
+        "0000ff" "7f00ff" "ff00ff" "ff007f"
+    )
+    GRADIENT_LENGTH=10
+
     build_gradient() {
+        local offset=$((RANDOM % ''${#RAINBOW[@]}))
+        local count=''${#RAINBOW[@]}
+
         printf '{ colors = { '
 
-        for ((i = 0; i < 10; i++)); do
-        printf '"0xff%s"' "$(openssl rand -hex 3)"
+        for ((i = 0; i < GRADIENT_LENGTH; i++)); do
+            local index=$(((offset + i) % count))
+            printf '"0xff%s"' "''${RAINBOW[index]}"
 
-        if (( i < 9 )); then
-            printf ', '
-        fi
+            if ((i < GRADIENT_LENGTH - 1)); then
+                printf ', '
+            fi
         done
 
         printf ' }, angle = 270 }'

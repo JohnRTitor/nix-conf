@@ -137,6 +137,9 @@ in
 
         # (mkBind ''mainMod .. " + o"'' "OBS Studio" (dspExec "obs") { })
         (mkBind ''mainMod .. " + ALT + c"'' "Color Picker" (dspExec "hyprpicker -a") { })
+
+        # ── Appearance ──────────────────────────────────────────────────────
+        (mkBind ''mainMod .. " + SHIFT + b"'' "Shuffle Border Colors" (dspExec "random-border-colors") { })
         # (mkBind ''mainMod .. " + g"'' "GIMP" (dspExec "gimp") { })
         # (mkBind ''mainMod .. " + ALT + m"'' "Audio Control" (dspExec "pwvucontrol") { })
 

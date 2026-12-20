@@ -12,8 +12,6 @@ in
       [
         # "dbus-update-activation-environment --all --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP"
         # "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP"
-
-        "random-border-colors" # Disable this if you have performance issues
       ]
       ++ lib.optionals (statusbar != "noctalia") [
         "killall -q awww;sleep .5 && awww-daemon"

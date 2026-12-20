@@ -7,6 +7,22 @@
 }:
 let
   animChoice = ./animations-def.nix;
+
+  # Hue-ordered rainbow palette for the animated active-window border.
+  rainbowBorder = [
+    "0xffff0000"
+    "0xffff7f00"
+    "0xffffff00"
+    "0xff7fff00"
+    "0xff00ff00"
+    "0xff00ff7f"
+    "0xff00ffff"
+    "0xff007fff"
+    "0xff0000ff"
+    "0xff7f00ff"
+    "0xffff00ff"
+    "0xffff007f"
+  ];
 in
 {
   imports = [
@@ -108,7 +124,10 @@ in
         gaps_out = 8;
         border_size = 2;
         resize_on_border = true;
-        "col.active_border" = "rgb(${config.lib.stylix.colors.base08})";
+        "col.active_border" = {
+          colors = rainbowBorder;
+          angle = 270;
+        };
         "col.inactive_border" = "rgb(${config.lib.stylix.colors.base01})";
       };
 

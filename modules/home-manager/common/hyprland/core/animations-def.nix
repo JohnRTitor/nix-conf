@@ -45,6 +45,16 @@ in
           1
         ]
       ];
+      linear = [
+        [
+          0
+          0
+        ]
+        [
+          1
+          1
+        ]
+      ];
     };
 
     animation = [
@@ -81,6 +91,14 @@ in
         enabled = true;
         speed = 1;
         bezier = "liner";
+      }
+      {
+        # Rotates the active border gradient forever -> animated rainbow.
+        leaf = "borderangle";
+        enabled = true;
+        speed = 80;
+        bezier = "linear";
+        style = "loop";
       }
       {
         leaf = "fade";
