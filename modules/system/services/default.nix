@@ -19,7 +19,11 @@
     ./containers
   ];
 
-  services.tailscale.enable = true;
+  # services.tailscale.enable = true;
+  #
+  # KEEP THIS DISABLED, ENABLE WIREGUARD ON YOUR PHONE SINCE YOU USE HOTSPOT
+  # environment.systemPackages = [ pkgs.wireguard-tools ];
+  # networking.wg-quick.interfaces.wg0.configFile = "/etc/wireguard/wg0.conf";
 
   /*
     ## Essential services ##
