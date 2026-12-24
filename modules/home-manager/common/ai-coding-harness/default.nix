@@ -18,5 +18,8 @@
 
     # MCP server for Rust rewrites
     inputs.nur-packages.packages.${system}.rust-anything
+
+    # MCP server for reverse engineering binaries, APKs, Electron apps, etc.
+    inputs.llm-agents.packages.${system}.rea
   ];
 }
