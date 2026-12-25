@@ -60,6 +60,10 @@
       terminal = "kitty";
       guiSuite = "gnome";
       openrgb = true;
+      ollama = false;
+      llama-cpp = false;
+      odysseus = false;
+      open-webui = false;
     };
   };
 }

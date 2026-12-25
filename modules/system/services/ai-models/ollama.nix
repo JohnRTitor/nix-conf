@@ -8,11 +8,10 @@
 }:
 
 let
-  ## PREFS ##
-  enableOllama = false;
+  cfg = config.myOptions.programsSettings;
   rocmOverrideGfx = "10.3.0";
 in
-lib.mkIf enableOllama {
+lib.mkIf cfg.ollama {
   services.ollama = {
     enable = true;
 

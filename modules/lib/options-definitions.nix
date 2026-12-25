@@ -196,6 +196,10 @@
       };
 
       openrgb = lib.mkEnableOption "OpenRGB";
+      ollama = lib.mkEnableOption "Ollama local LLM service";
+      llama-cpp = lib.mkEnableOption "llama.cpp local LLM server";
+      odysseus = lib.mkEnableOption "Odysseus AI chat UI";
+      open-webui = lib.mkEnableOption "Open WebUI for local LLMs";
     };
   };
 }

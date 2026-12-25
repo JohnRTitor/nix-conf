@@ -8,13 +8,10 @@
 }:
 
 let
-  ## PREFS ##
-  enableOdysseus = false;
-  enableOpenWebUI = false;
-
+  cfg = config.myOptions.programsSettings;
 in
 lib.mkMerge [
-  (lib.mkIf enableOdysseus {
+  (lib.mkIf cfg.odysseus {
     services.odysseus = {
       enable = true;
       # Add admin password, admin user here
@@ -41,7 +38,7 @@ lib.mkMerge [
     ];
   })
 
-  (lib.mkIf enableOpenWebUI {
+  (lib.mkIf cfg.open-webui {
     # Creates a Web UI for running models via Ollama at http://127.0.0.20:3000
     services.open-webui = {
       enable = true;

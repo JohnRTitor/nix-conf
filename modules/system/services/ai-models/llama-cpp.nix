@@ -8,8 +8,7 @@
 }:
 
 let
-  ## PREFS ##
-  enableLlamaCPP = false;
+  cfg = config.myOptions.programsSettings;
 
   rocmOverrideGfx = "10.3.0";
 
@@ -115,7 +114,7 @@ let
       null;
 in
 
-lib.mkIf enableLlamaCPP {
+lib.mkIf cfg.llama-cpp {
   services.llama-cpp = {
     enable = true;
 
