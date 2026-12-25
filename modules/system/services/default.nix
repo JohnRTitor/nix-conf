@@ -36,9 +36,8 @@
   */
 
   # Enable the sched_ext (BPF) user-space CPU scheduler daemon
-  services.scx = {
+  services.scx-loader = {
     enable = false;
-    package = pkgs.scx.rustscheds;
 
     # Choose the active scheduler target.
     # ---------------------------------------------------------------------------------
@@ -61,8 +60,7 @@
     #   - Supports the "--no-adaptive" flag to strip down processing overhead.
     # ---------------------------------------------------------------------------------
 
-    scheduler = "scx_pandemonium";
-    # extraArgs = [ "--performance" ];
+    config.default_sched = "scx_pandemonium";
   };
 
   # Accounts daemon is needed to remember passwords and other account information

@@ -13,18 +13,6 @@
     #   url = "https://github.com/NixOS/nixpkgs/pull/123456.diff";
     #   flake = false;
     # };
-    nixpkgs-patch-bcachefs-module = {
-      url = "https://github.com/NixOS/nixpkgs/commit/4d2dabf5a95f0c2c8d1024479ed2223f9db7a116.patch?full_index=1";
-      flake = false;
-    };
-    nixpkgs-patch-hyprland-module = {
-      url = "https://github.com/NixOS/nixpkgs/commit/e39191632b474fcf86ca2a037ca9bb325c7f5a15.patch?full_index=1";
-      flake = false;
-    };
-    nixpkgs-patch-limine-module = {
-      url = "https://github.com/NixOS/nixpkgs/commit/4981f0e5d3e941f9c69b499da37f64e7b2a1fe55.patch?full_index=1";
-      flake = false;
-    };
 
     ### NIX ECOSYSTEM & UTILS ###
     flake-parts = {
@@ -111,16 +99,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # zsh-pulse: incremental syntax highlighting for zsh, in Rust.
-    # A local checkout, so the plugin can be rebuilt while it is being worked
-    # on.
     zsh-pulse = {
-      url = "github:johnrtitor/zsh-pulse";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    zen-browser = {
-      url = "github:youwen5/zen-browser-flake"; # Latest Zen Browser binary
+      url = "github:johnrtitor/zsh-pulse"; # zsh-pulse: incremental syntax highlighting and completion
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -165,7 +145,7 @@
       "https://johnrtitor.cachix.org"
       "https://cache.numtide.com"
       "https://install.determinate.systems"
-      # "https://cache.flakehub.com" # requires login
+      # "https://cache.flakehub.com" # requires login to flakehub
       "https://nyx-cache.chaotic.cx/"
     ];
     extra-trusted-public-keys = [
