@@ -154,17 +154,9 @@
       }
 
       {
-        name = "vscodium";
+        name = "VScode";
         match = {
-          class = "^(codium(-url-handler)?|VSCodium)$";
-        };
-        tag = "+projects";
-      }
-
-      {
-        name = "vscode";
-        match = {
-          class = "^(code(-url-handler)?|VSCode)$";
+          class = "^(code(-url-handler)?|VSCode|codium(-url-handler)?|VSCodium|com.rokartur.rscode)$";
         };
         tag = "+projects";
       }

@@ -24,7 +24,7 @@
       shell = "zsh"; # user default shell # choose either zsh or bash
       clockType = "24h";
       default-browser = "google-chrome";
-      vscode = "unmanaged"; # "managed" | "unmanaged" | "disabled"
+      vscode = "rscode";
     };
     userSettings."masum-work" = {
       username = "masum-work";
@@ -35,7 +35,7 @@
       shell = "zsh"; # user default shell # choose either zsh or bash
       clockType = "24h";
       default-browser = "google-chrome";
-      vscode = "unmanaged"; # "managed" | "unmanaged" | "disabled"
+      vscode = "rscode";
     };
 
     servicesSettings = {

@@ -129,6 +129,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    rscode = {
+      url = "github:rokartur/rscode";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nix-vscode-extensions = {
       url = "github:nix-community/nix-vscode-extensions"; # Grab latest VScode extensions as a package;
       inputs.nixpkgs.follows = "nixpkgs";

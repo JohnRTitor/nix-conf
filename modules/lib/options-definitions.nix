@@ -104,6 +104,7 @@
               };
               vscode = lib.mkOption {
                 type = lib.types.enum [
+                  "rscode"
                   "managed"
                   "unmanaged"
                   "disabled"
@@ -113,6 +114,7 @@
                   VS Code mode:
                   - "managed": settings and extensions are managed by Nix (read-only)
                   - "unmanaged": VS Code is installed, settings are edited in the app
+                  - "rscode": RSCode is installed, settings are edited in the app
                   - "disabled": VS Code is not installed
                 '';
               };

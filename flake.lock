@@ -1341,10 +1341,31 @@
         "nur": "nur",
         "nur-packages": "nur-packages",
         "odysseus": "odysseus",
+        "rscode": "rscode",
         "stylix": "stylix",
         "xdg-desktop-portal-gtk4": "xdg-desktop-portal-gtk4",
         "zen-browser": "zen-browser",
         "zsh-pulse": "zsh-pulse"
+      }
+    },
+    "rscode": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798161815,
+        "narHash": "sha256-Mu5hhAE+TtrzuViW/FLfwmSr092XofqGgGjDB6VOHCs=",
+        "owner": "rokartur",
+        "repo": "rscode",
+        "rev": "dafea1fcdf7d9282d90fbd74d361bcbfd6827402",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rokartur",
+        "repo": "rscode",
+        "type": "github"
       }
     },
     "rust-overlay": {

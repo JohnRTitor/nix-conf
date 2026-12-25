@@ -24,10 +24,14 @@ in
 {
   programs.vscode = lib.mkIf (vscodeMode != "disabled") {
     enable = true;
-    package = pkgs.vscode.override {
-      # if keyring does not work, try either "libsecret" or "gnome"
-      commandLineArgs = "--password-store=gnome-libsecret";
-    };
+    package =
+      if (vscodeMode == "rscode") then
+        inputs.rscode.packages.${pkgs.system}.default
+      else
+        pkgs.vscode.override {
+          # if keyring does not work, try either "libsecret" or "gnome"
+          commandLineArgs = "--password-store=gnome-libsecret";
+        };
 
     # Default profile managed by Nix, only used in "managed" mode
     profiles.default = lib.mkIf (vscodeMode == "managed") {
