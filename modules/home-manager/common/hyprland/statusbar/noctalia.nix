@@ -8,7 +8,6 @@
   programs.noctalia = {
     enable = true;
     systemd.enable = true;
-    package = inputs.noctalia.packages.${pkgs.system}.default;
   };
 
   # Install the Noctalia package and service

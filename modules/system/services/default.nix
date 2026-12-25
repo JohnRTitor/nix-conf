@@ -37,7 +37,7 @@
 
   # Enable the sched_ext (BPF) user-space CPU scheduler daemon
   services.scx-loader = {
-    enable = false;
+    enable = true;
 
     # Choose the active scheduler target.
     # ---------------------------------------------------------------------------------
@@ -47,11 +47,6 @@
     #   - Optimized heavily for gaming and handhelds (e.g., Steam Deck).
     #   - Focuses on consistent frame pacing and preventing 1% low framerate drops.
     #   - Supports the "--performance" flag to force aggressive execution behavior.
-    #
-    # * scx_rustland (The Safe Default):
-    #   - Excellent, proven choice for general desktop workloads.
-    #   - Balances throughput and responsiveness using a clean Rust design.
-    #   - Highly stable fallback if experimental schedulers cause kernel hiccups.
     #
     # * scx_pandemonium (The Choice for Developers):
     #   - Exceptional for heavy coding, code completion (LSP), and extreme background tasks.

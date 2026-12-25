@@ -67,7 +67,6 @@ in
             commonImports = [
               ### FLAKE MODULES ###
               inputs.nix-flatpak.homeManagerModules.nix-flatpak
-              inputs.noctalia.homeModules.default
 
               ### OPTIONS & PREFERENCES ###
               # To pass preferences and options definitions

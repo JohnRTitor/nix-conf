@@ -20,6 +20,14 @@
     inputs.nix-vscode-extensions.overlays.default
 
     (final: prev: {
+      # Use devenv from the last nixpkgs before the "update flake to latest" commit (f365acd),
+      # because newer nixpkgs revisions can fail to build devenv's pinned cachix/nix components.
+      devenv =
+        (import inputs.nixpkgs-devenv {
+          system = prev.stdenv.hostPlatform.system;
+          config.allowUnfree = true;
+        }).devenv;
+
       #   open-webui = pkgs-master.open-webui;
       # vesktop = prev.vesktop.override {
       #   pnpm_10_29_2 = final.pnpm_10;

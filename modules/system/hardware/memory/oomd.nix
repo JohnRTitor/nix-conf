@@ -1,4 +1,4 @@
-{ ... }: {
+{ config, lib, ... }: {
   # ─────────────────────────────────────────────────────────────
   # systemd-oomd: pressure-based safety net
   # ─────────────────────────────────────────────────────────────
@@ -142,7 +142,7 @@
   # scx scheduler — scx_lavd manages CPU scheduling for responsiveness.
   # If killed, the system falls back to the default scheduler, which
   # can cause hitches until the next reboot.
-  systemd.services.scx.serviceConfig = {
+  systemd.services.scx_loader.serviceConfig = lib.mkIf config.services.scx-loader.enable {
     MemoryMin = "16M";
     MemoryLow = "32M";
     ManagedOOMPreference = "omit";
@@ -190,7 +190,7 @@
   # Ollama (local LLM inference) — can consume massive memory.
   # NOTE: models > 12GB VRAM will offload to CPU/RAM and can destabilize
   # the system (see ai-models.nix). MemoryMax is a hard safety cap.
-  systemd.services.ollama.serviceConfig = {
+  systemd.services.ollama.serviceConfig = lib.mkIf config.services.ollama.enable {
     MemoryHigh = "6G";
     MemoryMax = "10G";
     OOMScoreAdjust = "800";

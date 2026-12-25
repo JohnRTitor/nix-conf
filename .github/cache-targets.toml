@@ -45,9 +45,7 @@ name = "scx.rustscheds"
 # user = "masum"
 
 [[targets]]
-group = "nixos_config_attribute"
-hostname = "Ainz-NIX"
-name = "home-manager.users.masum.programs.noctalia.package"
+
 
 [[targets]]
 group = "nixos_config_attribute"

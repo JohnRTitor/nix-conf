@@ -26,7 +26,6 @@ lib.mkMerge [
       extraPortals = lib.mkForce [
         config.programs.hyprland.portalPackage
         selfPkgs.xdg-desktop-portal-gtk4
-
       ];
 
       # hyprland portal is already included (provides screen-sharing)

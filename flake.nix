@@ -5,6 +5,9 @@
     ### CORE REPOSITORIES ###
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"; # Unstable NixOS system (default)
     nixpkgs-master.url = "github:NixOS/nixpkgs/master"; # Master branch of nixpkgs, to get the absolute latest packages
+    # Pinned nixpkgs for devenv: use the last nixpkgs before "update flake to latest" (f365acd),
+    # because the updated nixpkgs fails to build devenv (nix fetchers from cachix nix fork).
+    nixpkgs-devenv.url = "github:NixOS/nixpkgs/1c89083e451e891152365b799595cf7790a43325";
 
     # Flake for patching Nixpkgs
     nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
@@ -94,11 +97,6 @@
 
     zsh-pulse = {
       url = "github:johnrtitor/zsh-pulse"; # zsh-pulse: incremental syntax highlighting and completion
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    noctalia = {
-      url = "github:noctalia-dev/noctalia"; # Latest Noctalia
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

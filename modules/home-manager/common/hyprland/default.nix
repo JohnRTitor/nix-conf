@@ -20,23 +20,19 @@
     ./statusbar/hyprpanel
   ];
 
-  home.packages =
-    with pkgs;
-    [
-      ## Hyprland Stuff ##
-      cliphist # clipboard history
-      nwg-look # gtk theme configure
-      pamixer
-      playerctl # media player control
+  home.packages = with pkgs; [
+    ## Hyprland Stuff ##
+    cliphist # clipboard history
+    nwg-look # gtk theme configure
+    pamixer
+    playerctl # media player control
+    nmrs-gui # network manager GUI
 
-      ## System Utilities ##
-      # provides gdbus and most importantly gio, which is used
-      # for providing trash action in most Electron apps
-      glib
-    ]
-    ++ [
-      selfPkgs.nmrs-gui
-    ];
+    ## System Utilities ##
+    # provides gdbus and most importantly gio, which is used
+    # for providing trash action in most Electron apps
+    glib
+  ];
 
-  systemd.user.packages = [ selfPkgs.nmrs-gui ];
+  systemd.user.packages = with pkgs; [ nmrs-gui ];
 }

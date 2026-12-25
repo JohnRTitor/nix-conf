@@ -64,7 +64,6 @@ in
         xdg-desktop-portal-gtk4 = inputs.xdg-desktop-portal-gtk4.packages.${system}.xdg-desktop-portal-gtk4;
         ananicy-rs = inputs.ananicy-rs.packages.${system}.ananicy-rs;
         zsh-pulse = inputs.zsh-pulse.packages.${system}.zsh-pulse;
-        nmrs-gui = pkgs.callPackage ../packages/nmrs-gui { };
         renode = pkgs.callPackage ../packages/renode { };
       };
     };

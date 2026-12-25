@@ -6,7 +6,7 @@
   ...
 }:
 {
-  boot.kernelPackages = pkgs.linuxPackages_cachyos-rt-bore;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   boot.kernelParams = [
     # Switch to lazy preemption for better performance
