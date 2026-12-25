@@ -9,7 +9,7 @@
 
 let
   ## PREFS ##
-  enableOllama = true;
+  enableOllama = false;
   rocmOverrideGfx = "10.3.0";
 in
 lib.mkIf enableOllama {
