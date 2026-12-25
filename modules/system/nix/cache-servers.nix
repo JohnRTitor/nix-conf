@@ -11,7 +11,6 @@
         "https://johnrtitor.cachix.org"
         "https://cache.numtide.com"
 
-        "https://install.determinate.systems"
         # "https://cache.flakehub.com" # requires login
 
         # cache mirror located in China

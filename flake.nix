@@ -32,13 +32,6 @@
       inputs.flake-parts.follows = "flake-parts";
     };
 
-    determinate-nix = {
-      url = "github:DeterminateSystems/nix-src";
-      # This can sometimes cause build failure due to using overlays internally
-      # inputs.nixpkgs.follows = "nixpkgs";
-      inputs.flake-parts.follows = "flake-parts";
-    };
-
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -144,7 +137,6 @@
       "https://nix-community.cachix.org"
       "https://johnrtitor.cachix.org"
       "https://cache.numtide.com"
-      "https://install.determinate.systems"
       # "https://cache.flakehub.com" # requires login to flakehub
       "https://nyx-cache.chaotic.cx/"
     ];
