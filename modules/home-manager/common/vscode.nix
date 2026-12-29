@@ -9,8 +9,8 @@
   osConfig,
   lib,
   pkgs,
-  self,
   inputs,
+  system,
   ...
 }:
 let
@@ -26,7 +26,7 @@ in
     enable = true;
     package =
       if (vscodeMode == "rscode") then
-        inputs.rscode.packages.${pkgs.system}.default
+        inputs.nur-packages.packages.${system}.rscode
       else
         pkgs.vscode.override {
           # if keyring does not work, try either "libsecret" or "gnome"

@@ -11,11 +11,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795803214,
-        "narHash": "sha256-Brhfrc+5GRemLF0XFYlRNGCgbVdfNm9oxioyg8MDlA0=",
+        "lastModified": 1798571567,
+        "narHash": "sha256-fTNL9AEOprCEfs+WAvFzuDwYljuP9uZa1FpO7z+s5ec=",
         "owner": "johnrtitor",
         "repo": "ananicy-rs",
-        "rev": "a05124c50a7abed338d97b7f014bd3cff8d36c0c",
+        "rev": "136dbe1bec5229ab6f8cc65e8ce28136cc0ec51a",
         "type": "github"
       },
       "original": {
@@ -892,11 +892,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798142239,
-        "narHash": "sha256-Y93VYZsU9kp2Lq+V7SkUjeI9anDIPeoyLk7Us27Y+UY=",
+        "lastModified": 1798562865,
+        "narHash": "sha256-Kg1U7jlWQT3eojaEchVtDwYqqvYHbdmBzcSCp9jUKYc=",
         "owner": "m-uvex",
         "repo": "loaf-fm",
-        "rev": "796b8879d0b6bec63b70f33ff89c3fd9b6182866",
+        "rev": "4923293f15a0c5e0d5268935209bad3b7ce899b6",
         "type": "github"
       },
       "original": {
@@ -1117,11 +1117,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797773997,
-        "narHash": "sha256-34Yrm5aGm+mQsozTN0iHDPqCO1APyeN1xL7EkGiZD2g=",
+        "lastModified": 1798548972,
+        "narHash": "sha256-xLUnS4BcETqFTTLavHeo1tnMMa04OJDJGiAGQbvh5qA=",
         "owner": "JohnRTitor",
         "repo": "nur-packages",
-        "rev": "add8724e3de3dd8dd11595a3338fbba512f77570",
+        "rev": "1ef39c4c6c5a7422a89ce606c4028451049fbbde",
         "type": "github"
       },
       "original": {
@@ -1226,30 +1226,9 @@
         "nur": "nur",
         "nur-packages": "nur-packages",
         "odysseus": "odysseus",
-        "rscode": "rscode",
         "stylix": "stylix",
         "xdg-desktop-portal-gtk4": "xdg-desktop-portal-gtk4",
         "zsh-pulse": "zsh-pulse"
-      }
-    },
-    "rscode": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798161815,
-        "narHash": "sha256-Mu5hhAE+TtrzuViW/FLfwmSr092XofqGgGjDB6VOHCs=",
-        "owner": "rokartur",
-        "repo": "rscode",
-        "rev": "dafea1fcdf7d9282d90fbd74d361bcbfd6827402",
-        "type": "github"
-      },
-      "original": {
-        "owner": "rokartur",
-        "repo": "rscode",
-        "type": "github"
       }
     },
     "rust-overlay": {
@@ -1462,11 +1441,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796297339,
-        "narHash": "sha256-c0LT2vv9bgZORVvPlWiPFMuDVvdOYOOJs0n+ir5v+ko=",
+        "lastModified": 1798547726,
+        "narHash": "sha256-8RtRBjtHSS8K+A7QZJkl5u0II4dpvsov1se5BAu1toE=",
         "owner": "johnrtitor",
         "repo": "xdg-desktop-portal-gtk4",
-        "rev": "0d7f1aa96e1554014fbf328096717af5849b8e70",
+        "rev": "f8b7d23eefd84253c327fc00a80ac7aed4867e99",
         "type": "github"
       },
       "original": {
